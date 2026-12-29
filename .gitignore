@@ -1,0 +1,6 @@
+__pycache__/
+.mypy_cache/
+# Distribution / packaging
+.Python
+venv/
+ENV/
