@@ -10,6 +10,6 @@ A Python utility to add +234 to Nigerian mobile numbers in a vCard (.vcf) file.
 
    `python3 contacts_fixer contacts.vcf`    
 
-- Updates and saves a fixed copy of the contacts in the same directory as the original file:
+- Updates and saves a fixed copy of the contacts in the same directory as the original file as "contacts_fixed.vcf":
 
    `python3 contacts_fixer contacts.vcf --write`
